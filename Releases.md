@@ -1,3 +1,13 @@
+# v. 4.0.7
+Allow reconnection of players during game
+- OLD: when a player disconnects it is removed at various (but not all levels).
+  This revealed an anomoly when the player reconnected and magically reclaimed
+  old score after answering question correctly.
+- NEW: the player still disconnects at the "Room" level, but is not removed at
+  the game level. At game level there is a status change to notify the emcee.
+  The player can reconnect and pick up previous score!
+- updated version to 4.0.7
+
 # v. 4.0.6
 - adjustments to projector.css
 - schema change
