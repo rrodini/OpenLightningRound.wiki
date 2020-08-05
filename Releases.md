@@ -1,3 +1,19 @@
+# v. 4.1.1
+Fixes
+- 'logger' variable is not instance variable of Scoreboard. It's a global.
+- tweak to size of 'setup-window'
+- diagnosed "Bad player index" log message. It's due to emcee marking 'incorrect' multiple times.
+- updated version to 4.1.1.
+
+# v. 4.1.0
+Multiple simultaneous games
+- required OO changes to ScoreBoard and concrete (PR, OLR, CR) Game types.
+- consistent use of 'this' to qualify instance variable references.
+- for local functions must pass 'this' as parameter 'self'
+- minimal testing on local machine (passed) of 2 OLR games with same player names.
+- no send of 'update-scoreboard' to projector client.
+- updated version to 4.1.0.
+
 # v. 4.0.7
 Allow reconnection of players during game
 - OLD: when a player disconnects it is removed at various (but not all levels).
