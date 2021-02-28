@@ -1,3 +1,8 @@
+# v. 4.2.0
+- Upgrade all infrastructure: node and npm modules (except winston logger)
+- Breaking changes w/ sockit.io (easy to fix)
+- version to 4.2.0.
+
 # v. 4.1.1
 Fixes
 - 'logger' variable is not instance variable of Scoreboard. It's a global.
